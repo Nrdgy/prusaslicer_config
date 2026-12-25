@@ -1,8 +1,6 @@
-*
-!*/
-!print/
-!printer/
-!shapes/
-!filament/
-!.gitignore
-
+/*
+!/.gitignore
+!/print/
+!/printer/
+!/filament/
+!/shapes/
